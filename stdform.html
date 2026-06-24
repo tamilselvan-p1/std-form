@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1 id="h1">STUDENT FORM</h1>
+    <div class="box1">
+        <form>
+        <table>
+            <tr>
+                <th>Name</th>
+                <td><input id="name1" type="text"></td>
+            </tr>
+            <tr>
+                <th>Age</th>
+                <td><input type="number" name="age" id="age1" ></td>
+            </tr>
+            <tr>
+                <th>Gender</th>
+                <td>Male<input type="radio" id="r1" name="Gender" value="Male"> Female<input type="radio" name="Gender"
+                        id="r2" value="Female"></td>
+            </tr>
+
+            <tr>
+                <th>Course</th>
+                <td><select name="" id="select1">
+                        <option value="Javascript">Javascript</option>
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                    </select></td>
+            </tr>
+
+            <tr>
+                <th>Email</th>
+                <td><input type="email" name="" id="email1" maxlength="100" required></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <button onclick="upt(event)" class="btn" id="update" style="width: 300px;" type="submit">Save</button>
+                </td>
+
+            </tr>
+        </table>
+        </form>
+    </div>
+
+    <div class="box2">
+        <table id="table">
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Course</th>
+                <th>Email</th>
+                <th>Action</th>
+            </tr>
+
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
